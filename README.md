@@ -83,19 +83,6 @@ go test ./... -coverprofile=coverage.out
 go tool cover -html=coverage.out -o coverage.html
 ```
 
-📌 Queues - Processamento Local
--------------------------------
-
-### 🔹 Comando de ajuda
-
-```bash
-go run ./cmd/cli/main.go help
-```
-
-### Processar fila - [nome-da-fila]
-```bash
-go run ./cmd/cli/main.go product:process --payload=""
-```
 
 
 
